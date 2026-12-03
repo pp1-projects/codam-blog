@@ -3,12 +3,35 @@
     <title>Codam</title>
     <link href="https://pp1-projects.github.io/codam-blog/feed.xml" rel="self" />
     <link href="https://pp1-projects.github.io/codam-blog" />
-    <updated>2026-12-01T15:53:32-03:00</updated>
+    <updated>2026-12-03T15:02:23-03:00</updated>
     <author>
         <name>Codam</name>
     </author>
     <id>https://pp1-projects.github.io/codam-blog</id>
 
+    <entry>
+        <title>Cordões da Codam</title>
+        <author>
+            <name>Codam</name>
+        </author>
+        <link href="https://pp1-projects.github.io/codam-blog/cordoes-da-codam/"/>
+        <id>https://pp1-projects.github.io/codam-blog/cordoes-da-codam/</id>
+        <media:content url="https://pp1-projects.github.io/codam-blog/media/posts/6/EQUIPE-CODAM-2022-MARKETING_2x_1x.jpeg" medium="image" />
+
+        <updated>2026-12-03T15:02:23-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://pp1-projects.github.io/codam-blog/media/posts/6/EQUIPE-CODAM-2022-MARKETING_2x_1x.jpeg" alt="Equipe da Codam" />
+                    Esse é um post de teste!!!
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://pp1-projects.github.io/codam-blog/media/posts/6/EQUIPE-CODAM-2022-MARKETING_2x_1x.jpeg" class="type:primaryImage" alt="Equipe da Codam" /></p>
+                <p>Esse é um post de <strong>teste</strong>!!!</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Do pedido à entrega: como personalizar brindes em 4 passos</title>
         <author>

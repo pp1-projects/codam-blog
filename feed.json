@@ -11,6 +11,21 @@
     },
     "items": [
         {
+            "id": "https://pp1-projects.github.io/codam-blog/cordoes-da-codam/",
+            "url": "https://pp1-projects.github.io/codam-blog/cordoes-da-codam/",
+            "title": "Cordões da Codam",
+            "summary": "Esse é um post de teste!!!",
+            "content_html": "<p>Esse é um post de <strong>teste</strong>!!!</p>",
+            "image": "https://pp1-projects.github.io/codam-blog/media/posts/6/EQUIPE-CODAM-2022-MARKETING_2x_1x.jpeg",
+            "author": {
+                "name": "Codam"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-03T15:02:23-03:00",
+            "date_modified": "2026-12-03T15:02:23-03:00"
+        },
+        {
             "id": "https://pp1-projects.github.io/codam-blog/do-pedido-a-entrega-como-personalizar-brindes/",
             "url": "https://pp1-projects.github.io/codam-blog/do-pedido-a-entrega-como-personalizar-brindes/",
             "title": "Do pedido à entrega: como personalizar brindes em 4 passos",
