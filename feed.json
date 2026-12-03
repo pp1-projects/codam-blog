@@ -11,20 +11,6 @@
     },
     "items": [
         {
-            "id": "https://pp1-projects.github.io/codam-blog/teste/",
-            "url": "https://pp1-projects.github.io/codam-blog/teste/",
-            "title": "teste",
-            "summary": "teste",
-            "content_html": "<p class=\"align-left\">teste</p>",
-            "author": {
-                "name": "Codam"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-12-03T11:20:32-03:00",
-            "date_modified": "2026-12-03T11:20:32-03:00"
-        },
-        {
             "id": "https://pp1-projects.github.io/codam-blog/do-pedido-a-entrega-como-personalizar-brindes/",
             "url": "https://pp1-projects.github.io/codam-blog/do-pedido-a-entrega-como-personalizar-brindes/",
             "title": "Do pedido à entrega: como personalizar brindes em 4 passos",
