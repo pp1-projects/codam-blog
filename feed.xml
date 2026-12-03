@@ -3,12 +3,32 @@
     <title>Codam</title>
     <link href="https://pp1-projects.github.io/codam-blog/feed.xml" rel="self" />
     <link href="https://pp1-projects.github.io/codam-blog" />
-    <updated>2026-12-01T15:53:32-03:00</updated>
+    <updated>2026-12-03T11:20:32-03:00</updated>
     <author>
         <name>Codam</name>
     </author>
     <id>https://pp1-projects.github.io/codam-blog</id>
 
+    <entry>
+        <title>teste</title>
+        <author>
+            <name>Codam</name>
+        </author>
+        <link href="https://pp1-projects.github.io/codam-blog/teste/"/>
+        <id>https://pp1-projects.github.io/codam-blog/teste/</id>
+
+        <updated>2026-12-03T11:20:32-03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    teste
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p class="align-left">teste</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Do pedido à entrega: como personalizar brindes em 4 passos</title>
         <author>
